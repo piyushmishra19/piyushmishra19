@@ -1,4 +1,4 @@
-# Hi, I'm Piyush 👋  
+# Hi, I'm Ishika 👋  
 
 🎓 B.E. CSE (Data Science) Student  
 💡 Passionate about Machine Learning, AI & Real-world problem solving  
