@@ -33,6 +33,8 @@ Key Highlights:
 - RESTful API integration.
 - Responsive user interface.
 
+Link- https://github.com/piyushmishra19/Care_Gate-
+
 ### 2. 📡 Vertex Presence – Smart Campus Attendance System
 An intelligent, passive attendance tracking and smart-campus monitoring solution that combines UHF RFID technology with anonymous AI-based headcount monitoring.
 
@@ -44,6 +46,8 @@ Key Highlights:
 - Faculty and administrator analytics dashboards.
 - Classroom utilization and attendance reports.
 
+Link - https://github.com/ishika9626/vertex-presence
+
 ### 3. 🚌 AIBTS – All India Bus Tracking System
 A transportation technology project focused on improving public transportation monitoring and making bus tracking more accessible and efficient.
 
@@ -51,6 +55,8 @@ Key Highlights:
 - Public transportation tracking concept.
 - Centralized bus information management.
 - Improved accessibility to transportation information.
+
+Link - https://github.com/piyushmishra19/AIBTS
 
 ### 4. 📚 Library Management System
 A software application designed to digitize and simplify library operations by managing books, library resources, and circulation activities.
@@ -60,6 +66,9 @@ Key Highlights:
 - Library resource organization.
 - Book issue and return management.
 - Simplified library operations.
+
+Link - https://github.com/piyushmishra19/library-management
+
 ## 🎯 Current Learning Goals
 
 - Strengthening Python and machine-learning fundamentals
